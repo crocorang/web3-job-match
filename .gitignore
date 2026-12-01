@@ -1,0 +1,9 @@
+# Personal profile and materials. Keep these off git.
+/profile.md
+cv/
+*.pdf
+.env
+.env.*
+/tracker.csv
+/applications/
+.DS_Store

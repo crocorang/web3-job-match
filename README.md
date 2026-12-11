@@ -131,4 +131,4 @@ You can also check a company's own careers page once you have a reason to look t
 
 ## License
 
-MIT, see `LICENSE`. The copyright line is year-only; set the name you want before you publish.
+MIT, see `LICENSE`.

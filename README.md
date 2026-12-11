@@ -25,7 +25,7 @@ You can paste the prompts into Grok Bot or into any other LLM agent that can rea
 3. For a role that looks interesting, paste `prompts/score-fit.md` with the posting link. If a hard filter fails, skip it.
 4. If you want to apply, paste `prompts/prepare-package.md`. The agent reads the posting and the form, lists every field, and drafts answers from your profile only.
 5. Review the full package. Give an explicit yes before anyone submits anything. If a site blocks an automated browser (file uploads, captchas, extra checks), submit it yourself from the finished answers.
-6. Log the result in your tracker so the same role is not suggested twice.
+6. Log the result in your tracker so the same role is not suggested twice. Create it once with `cp templates/tracker.csv tracker.csv` (`/tracker.csv` is gitignored, the template is not).
 7. If a call is booked, use `prompts/interview-prep.md`.
 
 Keep `profile.md`, files under `cv/`, PDFs, and your filled tracker off git. The `.gitignore` in this repo already does that.

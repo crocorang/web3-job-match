@@ -22,7 +22,7 @@ Prepare a complete application package for one role. Do not submit it. Do not em
 4. For anything you cannot answer from the profile (cover tone, role-specific essays, checkboxes, salary expectations), ask the candidate. Ask one question at a time. Never guess.
 5. Show the complete package and wait for an explicit yes before anyone submits.
 6. If submission will likely fail from an automated browser (file uploads, captchas, or extra server checks), say so, and give the candidate the finished answers and files to submit themselves.
-7. Prepare a tracker row (date, source, company, title, location, URL, score, status). Status stays "ready" until the candidate confirms a submission.
+7. Prepare one CSV row that matches the header of `templates/tracker.csv` exactly, in this order: `date_found,source,company,title,location,url,posted_date,fit_score,hard_filter,status,applied_date,notes`. Leave `applied_date` empty. Status stays `ready` until the candidate confirms a submission (see `examples/sample-package.md` for a filled row).
 
 ## Package layout
 

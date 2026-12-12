@@ -129,6 +129,8 @@ You can also check a company's own careers page once you have a reason to look t
 - Never submit an application, send an email, or sign up for a board on someone's behalf without an explicit yes.
 - Keep personal files (`profile.md`, CVs, PDFs) out of this repository.
 
+Built by [Sennin](https://sennin.me). More crypto tools: [Sennin Terminal](https://terminal.sennin.me).
+
 ## License
 
 MIT, see `LICENSE`.
